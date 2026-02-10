@@ -15,7 +15,6 @@ const SKILLS = [
     { name: 'TypeScript', icon: 'fab fa-js', color: '#3178c6', category: 'Frontend' },
     { name: 'Node.js', icon: 'fab fa-node', color: '#339933', category: 'Backend' },
     { name: 'Python', icon: 'fab fa-python', color: '#3776ab', category: 'Backend' },
-    { name: 'PostgreSQL', icon: 'fas fa-database', color: '#336791', category: 'Database' },
     { name: 'Git', icon: 'fab fa-git-alt', color: '#f05032', category: 'Tools' },
 ];
 
